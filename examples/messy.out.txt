@@ -1,0 +1,4 @@
+4 row(s), 2 container(s): 2 error(s), 1 warning(s)
+  CAIU1111111: error: unknown-type: row 4: '99XX' is not a known dry-container type
+  MSCU1234567: error: over-capacity: 20GP: cargo 40.0 CBM exceeds planning capacity 33.2 CBM (120.5%)
+  TCLU7654321: warning: tight-fit: 40GP: cargo 62.0 CBM is above 85% of planning capacity 67.7 CBM (91.6%)

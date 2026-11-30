@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="926" height="174" viewBox="0 0 926 174" role="img" aria-label="Terminal screenshot: cube-csv examples/load.csv">
+<metadata>readme-shots 0.2.0; output-sha256=6f3008649b8fafc7; command=cube-csv examples/load.csv</metadata>
+<rect width="926" height="174" rx="10" fill="#1e1e2e" stroke="#3a3a4d"/>
+<path d="M0 38 V10 a10 10 0 0 1 10 -10 H916 a10 10 0 0 1 10 10 V38 Z" fill="#2b2b3c"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="19" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="19" r="6" fill="#27c93f"/>
+<text x="463.0" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" fill="#9aa0b5">cube-csv examples/load.csv</text>
+<text x="18" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" textLength="235.2" lengthAdjust="spacing"><tspan fill="#7ee787" font-weight="bold">$ </tspan><tspan fill="#d8dee9" font-weight="bold">cube-csv examples/load.csv</tspan></text>
+<text x="18" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="420.0" lengthAdjust="spacing"><tspan fill="#d8dee9">4 row(s), 2 container(s): 2 error(s), 1 warning(s)</tspan></text>
+<text x="18" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="697.2" lengthAdjust="spacing"><tspan fill="#d8dee9">  CAIU1111111: error: unknown-type: row 4: '99XX' is not a known dry-container type</tspan></text>
+<text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="848.4" lengthAdjust="spacing"><tspan fill="#d8dee9">  MSCU1234567: error: over-capacity: 20GP: cargo 40.0 CBM exceeds planning capacity 33.2 CBM (120.5%)</tspan></text>
+<text x="18" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve" style="white-space:pre" fill="#d8dee9" textLength="890.4" lengthAdjust="spacing"><tspan fill="#d8dee9">  TCLU7654321: warning: tight-fit: 40GP: cargo 62.0 CBM is above 85% of planning capacity 67.7 CBM (91.6%)</tspan></text>
+</svg>
